@@ -1,0 +1,7 @@
+{
+  "name": "eeacks.bridge.modularfury",
+  "version": "1.0.0",
+  "displayName": "VRCFury → Modular Avatar BlendShape Sync",
+  "description": "Applies Modular Avatar BlendShape Sync mappings to VRCFury Toggle animations during avatar builds.",
+  "unity": "2022.3"
+}

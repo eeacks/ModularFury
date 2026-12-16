@@ -1,0 +1,5 @@
+{
+  "name": "VrcfuryMaBlendshapeSync.Editor",
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true
+}
